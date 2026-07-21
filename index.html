@@ -5,63 +5,122 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nexus Educação Empreendedora</title>
   <meta name="description" content="Crescer sozinho custa caro. Encontre uma comunidade empresarial onde empresários compartilham experiências reais, aprendem juntos e transformam conhecimento em ação." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,900;1,500&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- BARRA FIXA (aparece ao rolar) -->
+  <div class="stickybar" id="stickybar">
+    <span class="stickybar__text">Crescer sozinho custa caro.</span>
+    <a href="#formulario" class="btn btn--primary btn--sm">Quero conhecer o Nexus</a>
+  </div>
 
   <!-- HERO -->
   <header class="hero" id="topo">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="container hero__content">
       <span class="logo">NEXUS</span>
-      <h1 class="hero__headline">Crescer sozinho<br />custa caro.</h1>
+
+      <p class="eyebrow">Comunidade empresarial · Pelotas</p>
+
+      <h1 class="hero__headline">Crescer <em>sozinho</em><br />custa caro.</h1>
+
       <p class="hero__body">
-        Enquanto muitos empresários tentam resolver tudo sozinhos, outros aceleram seus resultados
-        aprendendo com quem enfrenta desafios parecidos todos os dias.
+        Enquanto muitos empresários tentam resolver tudo por conta própria, outros aceleram
+        resultados aprendendo com quem enfrenta os mesmos desafios todos os dias. O Nexus é a
+        comunidade que conecta essas pessoas.
       </p>
-      <p class="hero__body">
-        O Nexus é uma comunidade empresarial criada para conectar empreendedores, empresários e
-        lideranças que acreditam no crescimento através da troca de experiências, aprendizado
-        prático e relacionamentos de valor.
-      </p>
-      <a href="#formulario" class="btn btn--primary hero__cta">Quero conhecer o Nexus</a>
+
+      <div class="hero__actions">
+        <a href="#formulario" class="btn btn--primary">Quero conhecer o Nexus</a>
+        <span class="hero__microcopy">Preenchimento rápido. Retorno pelo WhatsApp.</span>
+      </div>
+
       <ul class="hero__checklist">
         <li>✓ Empresários e líderes de Pelotas</li>
-        <li>✓ Encontros práticos</li>
+        <li>✓ Encontros práticos, não teóricos</li>
         <li>✓ Networking com propósito</li>
       </ul>
+
+      <!-- COMPARATIVO SOZINHO x EM COMUNIDADE -->
+      <div class="compare">
+        <div class="compare__col compare__col--alone">
+          <span class="compare__label">Sozinho</span>
+          <ul>
+            <li>Decide no escuro</li>
+            <li>Aprende só com os próprios erros</li>
+            <li>Rede pequena, sempre a mesma</li>
+          </ul>
+        </div>
+        <div class="compare__divider" aria-hidden="true"></div>
+        <div class="compare__col compare__col--nexus">
+          <span class="compare__label">No Nexus</span>
+          <ul>
+            <li>Decide com direção</li>
+            <li>Aprende com o erro dos outros</li>
+            <li>Rede em expansão constante</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <!-- SEÇÃO 2 — O QUE É O NEXUS -->
-    <section class="section" id="sobre">
+    <!-- 01 — O PROBLEMA -->
+    <section class="section" id="problema">
       <div class="container">
-        <h2 class="section__title reveal">O que é o Nexus?</h2>
+        <p class="eyebrow eyebrow--index">01 — O problema</p>
+        <h2 class="section__title reveal">O preço de decidir sozinho nem sempre aparece na planilha.</h2>
         <p class="section__lead reveal">
-          O Nexus Educação Empreendedora é uma comunidade criada para empresários que acreditam que
-          crescimento acontece quando existe direção, troca de experiências e ação prática.
+          Ele aparece na oportunidade que passou batida. Na contratação errada. Na estratégia que
+          só fazia sentido pra você, dentro da sua própria cabeça.
         </p>
+
+        <div class="grid grid--3">
+          <div class="chip reveal">Decisões tomadas no isolamento</div>
+          <div class="chip reveal">Erros que uma conversa teria evitado</div>
+          <div class="chip reveal">Crescimento mais lento do que poderia ser</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — O MÉTODO -->
+    <section class="section section--alt" id="metodo">
+      <div class="container">
+        <p class="eyebrow eyebrow--index">02 — O método</p>
+        <h2 class="section__title reveal">Direção. Troca. Conexão. Ação.</h2>
         <p class="section__lead reveal">
-          Mais do que networking, o Nexus conecta pessoas que enfrentam desafios parecidos e querem
-          construir negócios melhores através do aprendizado coletivo.
+          Um ciclo simples que se repete a cada encontro — e que sustenta tudo o que o Nexus
+          oferece.
         </p>
 
         <div class="grid grid--4">
-          <div class="card reveal">
+          <div class="card card--method reveal">
+            <span class="card__number">01</span>
             <h3 class="card__title">Direção</h3>
             <p class="card__text">Conteúdo que ajuda você a tomar melhores decisões.</p>
           </div>
-          <div class="card reveal">
+          <div class="card card--method reveal">
+            <span class="card__number">02</span>
             <h3 class="card__title">Troca</h3>
             <p class="card__text">Empresários compartilhando experiências reais.</p>
           </div>
-          <div class="card reveal">
+          <div class="card card--method reveal">
+            <span class="card__number">03</span>
             <h3 class="card__title">Conexões</h3>
             <p class="card__text">Relacionamentos que geram oportunidades.</p>
           </div>
-          <div class="card reveal">
+          <div class="card card--method reveal">
+            <span class="card__number">04</span>
             <h3 class="card__title">Ação</h3>
             <p class="card__text">Conhecimento que sai do papel.</p>
           </div>
@@ -69,10 +128,11 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 3 — PARA QUEM É -->
-    <section class="section section--alt" id="para-quem">
+    <!-- 03 — PARA QUEM -->
+    <section class="section" id="para-quem">
       <div class="container">
-        <h2 class="section__title reveal">Para quem é o Nexus?</h2>
+        <p class="eyebrow eyebrow--index">03 — Para quem</p>
+        <h2 class="section__title reveal">Feito para quem lidera — não para quem só assiste.</h2>
 
         <ul class="checklist reveal">
           <li>✔ Empresários</li>
@@ -87,12 +147,20 @@
           provavelmente o Nexus foi feito para você.
         </p>
       </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>EMPRESÁRIOS&nbsp;&nbsp;•&nbsp;&nbsp;EMPREENDEDORES&nbsp;&nbsp;•&nbsp;&nbsp;GESTORES&nbsp;&nbsp;•&nbsp;&nbsp;SÓCIOS&nbsp;&nbsp;•&nbsp;&nbsp;DIRETORES&nbsp;&nbsp;•&nbsp;&nbsp;CEOs&nbsp;&nbsp;•&nbsp;&nbsp;COORDENADORES&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+          <span>EMPRESÁRIOS&nbsp;&nbsp;•&nbsp;&nbsp;EMPREENDEDORES&nbsp;&nbsp;•&nbsp;&nbsp;GESTORES&nbsp;&nbsp;•&nbsp;&nbsp;SÓCIOS&nbsp;&nbsp;•&nbsp;&nbsp;DIRETORES&nbsp;&nbsp;•&nbsp;&nbsp;CEOs&nbsp;&nbsp;•&nbsp;&nbsp;COORDENADORES&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        </div>
+      </div>
     </section>
 
-    <!-- SEÇÃO 4 — O QUE VOCÊ ENCONTRA AQUI -->
-    <section class="section" id="encontra">
+    <!-- 04 — A EXPERIÊNCIA -->
+    <section class="section section--alt" id="encontra">
       <div class="container">
-        <h2 class="section__title reveal">O que você encontra aqui?</h2>
+        <p class="eyebrow eyebrow--index">04 — A experiência</p>
+        <h2 class="section__title reveal">O que você encontra dentro do Nexus</h2>
 
         <div class="grid grid--3">
           <div class="card card--icon reveal">
@@ -123,10 +191,11 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 5 — MOMENTO FORTE -->
+    <!-- 05 — POR QUE FUNCIONA -->
     <section class="section section--dark" id="momento">
       <div class="container momentum">
         <div class="momentum__text reveal">
+          <p class="eyebrow eyebrow--index">05 — Por que funciona</p>
           <h2 class="section__title">Crescimento não acontece sozinho.</h2>
           <p class="section__lead">As melhores decisões quase sempre nascem das conversas certas.</p>
           <p class="section__lead">
@@ -140,36 +209,91 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 6 — COMO FUNCIONA -->
+    <!-- 06 — COMO FUNCIONA -->
     <section class="section" id="como-funciona">
       <div class="container">
-        <h2 class="section__title reveal">Como funciona</h2>
+        <p class="eyebrow eyebrow--index">06 — Como funciona</p>
+        <h2 class="section__title reveal">Do cadastro ao primeiro encontro</h2>
 
         <ol class="timeline">
           <li class="timeline__step reveal">
-            <span class="timeline__number">①</span>
+            <span class="timeline__number">01</span>
             <span class="timeline__label">Faça seu cadastro</span>
           </li>
           <li class="timeline__step reveal">
-            <span class="timeline__number">②</span>
+            <span class="timeline__number">02</span>
             <span class="timeline__label">Nossa equipe entra em contato</span>
           </li>
           <li class="timeline__step reveal">
-            <span class="timeline__number">③</span>
+            <span class="timeline__number">03</span>
             <span class="timeline__label">Conheça a comunidade</span>
           </li>
           <li class="timeline__step reveal">
-            <span class="timeline__number">④</span>
+            <span class="timeline__number">04</span>
             <span class="timeline__label">Participe dos próximos passos</span>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- SEÇÃO 7 — FORMULÁRIO -->
-    <section class="section section--alt" id="formulario">
+    <!-- 07 — PERGUNTAS FREQUENTES -->
+    <section class="section section--alt" id="faq">
       <div class="container">
+        <p class="eyebrow eyebrow--index">07 — Antes de decidir</p>
+        <h2 class="section__title reveal">Perguntas frequentes</h2>
+
+        <div class="faq reveal">
+          <details class="faq__item" name="faq">
+            <summary>Preciso ter uma empresa grande para participar?</summary>
+            <p>
+              Não. O Nexus é feito para empresários, empreendedores e gestores em diferentes
+              momentos do negócio — o que une o grupo é a vontade de crescer com direção, não o
+              tamanho da empresa.
+            </p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Isso é só mais um grupo de networking?</summary>
+            <p>
+              Não. Networking é consequência, não o objetivo. O foco do Nexus é direção prática e
+              troca real entre quem enfrenta desafios parecidos — as conexões acontecem
+              naturalmente ao longo do caminho.
+            </p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Quanto tempo preciso dedicar?</summary>
+            <p>
+              O suficiente para participar dos encontros. Não é um curso longo nem uma segunda
+              jornada de trabalho — é um espaço pontual para pensar com clareza sobre o seu
+              negócio.
+            </p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Como funciona depois que eu me cadastro?</summary>
+            <p>
+              Você preenche o formulário abaixo, nossa equipe entra em contato pelo WhatsApp e
+              conta com calma os próximos passos — sem compromisso.
+            </p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>O Nexus é só para Pelotas?</summary>
+            <p>
+              Hoje o foco é a comunidade empresarial de Pelotas — pessoas que podem se encontrar
+              pessoalmente e construir relações reais.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 — FORMULÁRIO -->
+    <section class="section" id="formulario">
+      <div class="container">
+        <p class="eyebrow eyebrow--index">08 — O próximo passo</p>
         <h2 class="section__title reveal">Quero conhecer o Nexus</h2>
+        <p class="section__lead reveal">
+          Preencha em 20 segundos. Sem e-mail, sem enrolação — você será chamado direto no
+          WhatsApp.
+        </p>
 
         <form class="form reveal" id="lead-form" novalidate>
           <div class="form__field">

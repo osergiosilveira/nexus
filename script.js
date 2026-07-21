@@ -7,12 +7,12 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 // Reveal on scroll (progressive enhancement: elements are visible by default
 // in CSS; only add the hidden/animated state once JS is confirmed running)
 const revealEls = document.querySelectorAll(".reveal");
-const observer = new IntersectionObserver(
+const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
+        revealObserver.unobserve(entry.target);
       }
     });
   },
@@ -20,8 +20,42 @@ const observer = new IntersectionObserver(
 );
 revealEls.forEach((el) => {
   el.classList.add("reveal-init");
-  observer.observe(el);
+  revealObserver.observe(el);
 });
+
+// Sticky CTA bar: shows once the hero is scrolled past, hides again once the
+// lead form (which already has its own CTA) enters view.
+const stickybar = document.getElementById("stickybar");
+const hero = document.getElementById("topo");
+const formSection = document.getElementById("formulario");
+
+if (stickybar && hero && formSection) {
+  const heroObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          stickybar.classList.add("is-visible");
+        } else {
+          stickybar.classList.remove("is-visible");
+        }
+      });
+    },
+    { threshold: 0 }
+  );
+  heroObserver.observe(hero);
+
+  const formObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          stickybar.classList.remove("is-visible");
+        }
+      });
+    },
+    { threshold: 0.2 }
+  );
+  formObserver.observe(formSection);
+}
 
 // Form handling
 const form = document.getElementById("lead-form");
